@@ -1,0 +1,17 @@
+services:
+  migrate:
+    build: !reset null
+    image: eszy-api:${ESZY_IMAGE_TAG:?set ESZY_IMAGE_TAG}
+    pull_policy: never
+  api:
+    build: !reset null
+    image: eszy-api:${ESZY_IMAGE_TAG:?set ESZY_IMAGE_TAG}
+    pull_policy: never
+  worker:
+    build: !reset null
+    image: eszy-api:${ESZY_IMAGE_TAG:?set ESZY_IMAGE_TAG}
+    pull_policy: never
+  web:
+    build: !reset null
+    image: eszy-web:${ESZY_IMAGE_TAG:?set ESZY_IMAGE_TAG}
+    pull_policy: never
